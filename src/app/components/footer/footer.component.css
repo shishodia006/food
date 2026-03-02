@@ -1,0 +1,10 @@
+.footer-link {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-link:hover {
+  color: #ffc107;
+  text-decoration: underline;
+}
